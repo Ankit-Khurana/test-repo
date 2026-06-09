@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SPV Financing Suitability Report — 2026-06-09</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #020617; color: #e2e8f0; font-family: 'Segoe UI', system-ui, sans-serif; padding: 40px 20px; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  h1 { font-size: 28px; font-weight: 800; color: #f8fafc; }
+  h2 { font-size: 20px; }
+  .subtitle { color: #64748b; font-size: 14px; margin-top: 6px; margin-bottom: 36px; }
+  table.summary { width: 100%; border-collapse: collapse; margin-bottom: 48px; }
+  table.summary th { text-align: left; color: #64748b; font-size: 12px; padding: 10px 12px; border-bottom: 1px solid #1e293b; }
+  table.summary td { padding: 12px; border-bottom: 1px solid #0f172a; vertical-align: middle; }
+  .section-header { font-size: 18px; font-weight: 700; color: #94a3b8; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 20px; padding-bottom: 8px; border-bottom: 1px solid #1e293b; }
+  tbody tr:hover td { background: #0f172a; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Off-Balance Sheet SPV Financing Suitability</h1>
+  <p class="subtitle">
+    Structure modelled on: Apollo / Blackstone → SPV → Google TPUs → Anthropic (lessee) + Broadcom (backstop) &nbsp;·&nbsp; Report date: 2026-06-09
+  </p>
+
+  <div class="section-header">Summary Rankings</div>
+  <table class="summary">
+    <thead>
+      <tr>
+        <th>#</th><th>Company</th><th>Industry</th><th>Total Score</th><th>Rating</th>
+      </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td style="color:#94a3b8;">1</td>
+          <td><strong>NextEra Energy</strong><span style="color:#64748b;font-size:12px;"> (NEE)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Utilities / Renewable Energy</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#22c55e;height:100%;width:94.5%;"></div></div> <span style="color:#22c55e;font-weight:700;">94.5</span></td>
+          <td><span style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</span><br/><span style="font-size:16px;">★★★★★</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">2</td>
+          <td><strong>TSMC</strong><span style="color:#64748b;font-size:12px;"> (TSM)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Semiconductors / Foundry</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#22c55e;height:100%;width:86.5%;"></div></div> <span style="color:#22c55e;font-weight:700;">86.5</span></td>
+          <td><span style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</span><br/><span style="font-size:16px;">★★★★★</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">3</td>
+          <td><strong>Meta Platforms</strong><span style="color:#64748b;font-size:12px;"> (META)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Technology / Social Media</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#22c55e;height:100%;width:86.0%;"></div></div> <span style="color:#22c55e;font-weight:700;">86.0</span></td>
+          <td><span style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</span><br/><span style="font-size:16px;">★★★★★</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">4</td>
+          <td><strong>Equinix</strong><span style="color:#64748b;font-size:12px;"> (EQIX)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Data Centers / REIT</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#22c55e;height:100%;width:85.5%;"></div></div> <span style="color:#22c55e;font-weight:700;">85.5</span></td>
+          <td><span style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</span><br/><span style="font-size:16px;">★★★★★</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">5</td>
+          <td><strong>American Tower</strong><span style="color:#64748b;font-size:12px;"> (AMT)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Telecom Infrastructure / REIT</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#22c55e;height:100%;width:85.0%;"></div></div> <span style="color:#22c55e;font-weight:700;">85.0</span></td>
+          <td><span style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</span><br/><span style="font-size:16px;">★★★★★</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">6</td>
+          <td><strong>Air Lease Corporation</strong><span style="color:#64748b;font-size:12px;"> (AL)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Aviation / Aircraft Leasing</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#22c55e;height:100%;width:82.0%;"></div></div> <span style="color:#22c55e;font-weight:700;">82.0</span></td>
+          <td><span style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</span><br/><span style="font-size:16px;">★★★★★</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">7</td>
+          <td><strong>CoreWeave</strong><span style="color:#64748b;font-size:12px;"> (CRWV)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">AI Infrastructure / Cloud</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#06b6d4;height:100%;width:75.0%;"></div></div> <span style="color:#06b6d4;font-weight:700;">75.0</span></td>
+          <td><span style="color:#06b6d4;font-weight:700;">SUITABLE</span><br/><span style="font-size:16px;">★★★★☆</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">8</td>
+          <td><strong>Anthropic</strong><span style="color:#64748b;font-size:12px;"> (Private)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Artificial Intelligence</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#06b6d4;height:100%;width:63.0%;"></div></div> <span style="color:#06b6d4;font-weight:700;">63.0</span></td>
+          <td><span style="color:#06b6d4;font-weight:700;">SUITABLE</span><br/><span style="font-size:16px;">★★★★☆</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">9</td>
+          <td><strong>Rivian</strong><span style="color:#64748b;font-size:12px;"> (RIVN)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Electric Vehicles / Manufacturing</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#eab308;height:100%;width:52.0%;"></div></div> <span style="color:#eab308;font-weight:700;">52.0</span></td>
+          <td><span style="color:#eab308;font-weight:700;">CONDITIONALLY SUITABLE</span><br/><span style="font-size:16px;">★★★☆☆</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">10</td>
+          <td><strong>Palantir Technologies</strong><span style="color:#64748b;font-size:12px;"> (PLTR)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Software / Government Analytics</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#eab308;height:100%;width:41.0%;"></div></div> <span style="color:#eab308;font-weight:700;">41.0</span></td>
+          <td><span style="color:#eab308;font-weight:700;">CONDITIONALLY SUITABLE</span><br/><span style="font-size:16px;">★★★☆☆</span></td>
+        </tr></tbody>
+  </table>
+
+  <div class="section-header">Detailed Analysis</div>
+  
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">NextEra Energy
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (NEE)</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Utilities / Renewable Energy &nbsp;·&nbsp; USA</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#22c55e;">94.5<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">Largest US renewable energy producer. Uses project finance SPVs extensively for wind and solar portfolios.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: NextEra YieldCo / Wind/Solar Portfolio ABS (recurring $2B+ programs).</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:95.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">19.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Renewable Energy Assets (Solar, Wind) has strong SPV financing precedent. Standardization score 8/10 → +4.0 pts. Strong residual value (65%) supports senior tranche coverage. Long asset life (25yr) supports 7–10yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:95.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">19.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (90%) → predictable lease coverage. Strong, stable EBITDA margin (55%; 3yr avg 53%). Solid revenue growth (10% 3yr CAGR). Diversified revenue base with long-term contracts (88%).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:92.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High existing leverage (5.2x Net Debt/EBITDA) — strong motivation to avoid on-balance-sheet debt. Investment-grade rating (A-) — off-BS preserves ratio metrics critical for maintaining IG. Very high CapEx intensity (71% of revenue) — SPV financing is a natural capital efficiency tool. Adequate interest coverage (3.1x).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:100.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">20.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Asset pool of $12,000M supports flagship SPV with full tranche stack (A1/A2/Mezz/Sub/Equity) and broad investor syndication. Annual CapEx of $15,000M creates a recurring pipeline for SPV programs. $21,000M revenue base attracts top-tier capital providers.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:90.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Investment-grade lessee (A-) — standard for SPV lease-backed deals. FCF covers estimated lease payments 6.0x — very strong debt service. Strong backstop ecosystem (US Government (IRA credits), Berkshire Hathaway) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$7,800M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$1,800M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$1,200M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$1,200M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> US Government (IRA credits) / Berkshire Hathaway
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">TSMC
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (TSM)</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Semiconductors / Foundry &nbsp;·&nbsp; Taiwan</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#22c55e;">86.5<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">World&#x27;s largest semiconductor foundry. $35B+ annual CapEx on cutting-edge fabs. Could SPV-finance equipment to manage on-balance-sheet leverage.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: Hypothetical: TSMC Arizona Fab Equipment Financing SPV.</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:72.5%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">14.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Semiconductor Manufacturing Equipment has strong SPV financing precedent. Standardization score 6/10 → +3.0 pts. Low residual value (30%) limits senior tranche LTV. Medium asset life (7yr) supports 3–5yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:90.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (80%) → predictable lease coverage. Strong, stable EBITDA margin (65%; 3yr avg 62%). Rapid revenue growth (22% 3yr CAGR) signals expanding capacity needs. Moderate concentration risk (25% top customer).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:70.0%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">14.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Minimal leverage (0.5x) — less urgent need for off-BS treatment. Investment-grade rating (AA-) — off-BS preserves ratio metrics critical for maintaining IG. Very high CapEx intensity (37% of revenue) — SPV financing is a natural capital efficiency tool. Strong interest coverage (35.0x) — can absorb lease cost premium.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:100.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">20.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Asset pool of $10,000M supports flagship SPV with full tranche stack (A1/A2/Mezz/Sub/Equity) and broad investor syndication. Annual CapEx of $32,000M creates a recurring pipeline for SPV programs. $87,000M revenue base attracts top-tier capital providers.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:100.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">20.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Strong credit (AA-) — A1/A2 notes can be rated AAA/AA with minimal credit enhancement. FCF covers estimated lease payments 22.5x — very strong debt service. Strong backstop ecosystem (Apple, NVIDIA, AMD) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$6,500M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$1,500M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$1,000M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$1,000M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> Apple / NVIDIA / AMD
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">Meta Platforms
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (META)</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Technology / Social Media &nbsp;·&nbsp; USA</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#22c55e;">86.0<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">Social media and AI hyperscaler spending $60B+/year on AI infrastructure. Could use SPVs to finance GPU clusters for Llama model training.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: Hypothetical: Meta AI Compute SPV (analog to Anthropic deal).</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:72.5%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">14.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">AI / HPC Compute (GPUs, TPUs, ASICs) has strong SPV financing precedent. Standardization score 8/10 → +4.0 pts. Low residual value (35%) limits senior tranche LTV. Short asset life (4yr) constrains tenor; requires faster amortization.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:87.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">17.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (92%) → predictable lease coverage. Acceptable EBITDA margin (60%; 3yr avg 50%). Solid revenue growth (15% 3yr CAGR). Diversified revenue base with long-term contracts (85%).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:70.0%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">14.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Minimal leverage (0.0x) — less urgent need for off-BS treatment. Investment-grade rating (AA) — off-BS preserves ratio metrics critical for maintaining IG. Very high CapEx intensity (23% of revenue) — SPV financing is a natural capital efficiency tool. Strong interest coverage (100.0x) — can absorb lease cost premium.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:100.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">20.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Asset pool of $20,000M supports flagship SPV with full tranche stack (A1/A2/Mezz/Sub/Equity) and broad investor syndication. Annual CapEx of $38,000M creates a recurring pipeline for SPV programs. $164,000M revenue base attracts top-tier capital providers.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:100.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">20.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Strong credit (AA) — A1/A2 notes can be rated AAA/AA with minimal credit enhancement. FCF covers estimated lease payments 32.5x — very strong debt service. Strong backstop ecosystem (NVIDIA, Broadcom) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$13,000M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$3,000M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$2,000M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$2,000M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> NVIDIA / Broadcom
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">Equinix
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (EQIX)</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Data Centers / REIT &nbsp;·&nbsp; USA</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#22c55e;">85.5<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">Global data center REIT. Uses JV/SPV structures for data center development. High leverage but very predictable colocation revenue.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: Equinix xScale data center JV with GIC ($11B, 2020).</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:95.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">19.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Data Center Infrastructure has strong SPV financing precedent. Standardization score 8/10 → +4.0 pts. Strong residual value (60%) supports senior tranche coverage. Long asset life (25yr) supports 7–10yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:87.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">17.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (90%) → predictable lease coverage. Strong, stable EBITDA margin (48%; 3yr avg 47%). Slow growth (9% 3yr CAGR). Diversified revenue base with long-term contracts (88%).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:77.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">15.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High existing leverage (6.0x Net Debt/EBITDA) — strong motivation to avoid on-balance-sheet debt. Sub-investment-grade (BBB-) — off-BS may help rating trajectory. Very high CapEx intensity (44% of revenue) — SPV financing is a natural capital efficiency tool. Adequate interest coverage (3.0x).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:92.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Asset pool of $5,000M supports flagship SPV with full tranche stack (A1/A2/Mezz/Sub/Equity) and broad investor syndication. Annual CapEx of $3,800M creates a recurring pipeline for SPV programs. $8,700M revenue base supports credible lessee profile.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:75.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">15.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Sub-IG lessee (BBB-) — requires strong backstop guarantor and higher subordination levels. FCF covers estimated lease payments 5.2x — very strong debt service. Strong backstop ecosystem (GIC, CPP Investments, Microsoft) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$3,250M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$750M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$500M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$500M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> GIC / CPP Investments / Microsoft
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">American Tower
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (AMT)</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Telecom Infrastructure / REIT &nbsp;·&nbsp; USA</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#22c55e;">85.0<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">Global telecom tower REIT. Classic SPV user — individual tower portfolios are routinely securitized in ABS structures.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: AMT Securitization Trusts (recurring ABS programs, ~$3–5B/year).</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:97.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">19.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Telecom / Tower Infrastructure has strong SPV financing precedent. Standardization score 9/10 → +4.5 pts. Strong residual value (70%) supports senior tranche coverage. Long asset life (30yr) supports 7–10yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:87.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">17.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (95%) → predictable lease coverage. Strong, stable EBITDA margin (62%; 3yr avg 61%). Slow growth (5% 3yr CAGR). Diversified revenue base with long-term contracts (92%).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:80.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">16.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High existing leverage (5.7x Net Debt/EBITDA) — strong motivation to avoid on-balance-sheet debt. Management targets IG — off-BS structure avoids on-balance-sheet debt that would delay IG achievement. High CapEx intensity (18% of revenue). Adequate interest coverage (3.5x).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:85.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">17.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Asset pool of $8,000M supports flagship SPV with full tranche stack (A1/A2/Mezz/Sub/Equity) and broad investor syndication. $1,800M annual CapEx supports repeat/shelf SPV program. $9,900M revenue base supports credible lessee profile.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:75.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">15.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Sub-IG lessee (BBB-) — requires strong backstop guarantor and higher subordination levels. FCF covers estimated lease payments 5.0x — very strong debt service. Strong backstop ecosystem (AT&amp;T, T-Mobile, Verizon) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$5,200M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$1,200M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$800M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$800M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> AT&amp;T / T-Mobile / Verizon
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">Air Lease Corporation
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (AL)</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Aviation / Aircraft Leasing &nbsp;·&nbsp; USA</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#22c55e;">82.0<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">Aircraft lessor owning 400+ aircraft leased to 100+ airlines globally. SPV financing is core to the business model.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: ALC 2024-1 Enhanced Equipment Trust Certificate (EETC).</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:97.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">19.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Aircraft / Aviation Fleet has strong SPV financing precedent. Standardization score 9/10 → +4.5 pts. Strong residual value (70%) supports senior tranche coverage. Long asset life (25yr) supports 7–10yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:87.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">17.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (98%) → predictable lease coverage. Strong, stable EBITDA margin (72%; 3yr avg 70%). Slow growth (8% 3yr CAGR). Diversified revenue base with long-term contracts (95%).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:77.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">15.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High existing leverage (10.2x Net Debt/EBITDA) — strong motivation to avoid on-balance-sheet debt. Sub-investment-grade (BBB) — off-BS may help rating trajectory. Very high CapEx intensity (148% of revenue) — SPV financing is a natural capital efficiency tool. Adequate interest coverage (2.8x).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:92.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Asset pool of $5,000M supports flagship SPV with full tranche stack (A1/A2/Mezz/Sub/Equity) and broad investor syndication. Annual CapEx of $4,000M creates a recurring pipeline for SPV programs. $2,700M revenue base supports credible lessee profile.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:55.0%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">11.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Sub-IG lessee (BBB) — requires strong backstop guarantor and higher subordination levels. FCF just covers lease payments (1.0x) — thin; growth required. Strong backstop ecosystem (Boeing, Airbus) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$3,250M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$750M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$500M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$500M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> Boeing / Airbus
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">CoreWeave
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (CRWV)</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">AI Infrastructure / Cloud &nbsp;·&nbsp; USA</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#06b6d4;">75.0<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#06b6d4;font-weight:700;">SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">GPU cloud provider with $15B+ in committed revenue from Microsoft/NVIDIA. Business model built around leasing AI compute to hyperscalers and AI labs.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: Analogous to the Anthropic/Blackstone TPU deal but as the SPV operator side.</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:82.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">16.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">AI / HPC Compute (GPUs, TPUs, ASICs) has strong SPV financing precedent. Standardization score 9/10 → +4.5 pts. Moderate residual value (40%) adequate for investment-grade tranching. Short asset life (4yr) constrains tenor; requires faster amortization.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:90.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (85%) → predictable lease coverage. Strong, stable EBITDA margin (32%; 3yr avg 28%). Rapid revenue growth (280% 3yr CAGR) signals expanding capacity needs. Moderate concentration risk (40% top customer).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:80.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">16.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High existing leverage (18.0x Net Debt/EBITDA) — strong motivation to avoid on-balance-sheet debt. Management targets IG — off-BS structure avoids on-balance-sheet debt that would delay IG achievement. Very high CapEx intensity (420% of revenue) — SPV financing is a natural capital efficiency tool. Weak interest coverage (1.2x) — lease costs may strain P&amp;L.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:92.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Asset pool of $15,000M supports flagship SPV with full tranche stack (A1/A2/Mezz/Sub/Equity) and broad investor syndication. Annual CapEx of $8,000M creates a recurring pipeline for SPV programs. $1,900M revenue base supports credible lessee profile.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#f97316;height:100%;width:30.0%;"></div></div><span style="color:#f97316;font-weight:600;font-size:13px;">6.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Unrated with low FCF — institutional investors will require heavy wrapping. FCF insufficient to cover lease (-2.1x) — revenue ramp or backstop critical. Strong backstop ecosystem (Microsoft, NVIDIA, Blackstone) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$9,750M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$2,250M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$1,500M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$1,500M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> Microsoft / NVIDIA / Blackstone
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">Anthropic
+                
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Artificial Intelligence &nbsp;·&nbsp; USA</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#06b6d4;">63.0<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#06b6d4;font-weight:700;">SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">Leading AI safety company operating large language models. Heavy compute consumer; the primary lessee in the $35B Blackstone/Apollo deal.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: $35B Blackstone/Apollo TPU SPV (2025) — the reference transaction.</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:82.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">16.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">AI / HPC Compute (GPUs, TPUs, ASICs) has strong SPV financing precedent. Standardization score 9/10 → +4.5 pts. Moderate residual value (45%) adequate for investment-grade tranching. Short asset life (3yr) constrains tenor; requires faster amortization.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:75.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">15.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (70%) → predictable lease coverage. Negative/near-zero EBITDA (-50%) — cannot support lease obligations. Rapid revenue growth (200% 3yr CAGR) signals expanding capacity needs. Diversified revenue base with long-term contracts (65%).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#f97316;height:100%;width:35.0%;"></div></div><span style="color:#f97316;font-weight:600;font-size:13px;">7.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Minimal leverage (0.0x) — less urgent need for off-BS treatment. Unrated — SPV structure provides access to institutional debt markets. Very high CapEx intensity (325% of revenue) — SPV financing is a natural capital efficiency tool. Weak interest coverage (0.0x) — lease costs may strain P&amp;L.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:92.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Asset pool of $35,000M supports flagship SPV with full tranche stack (A1/A2/Mezz/Sub/Equity) and broad investor syndication. Annual CapEx of $12,000M creates a recurring pipeline for SPV programs. $3,700M revenue base supports credible lessee profile.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#f97316;height:100%;width:30.0%;"></div></div><span style="color:#f97316;font-weight:600;font-size:13px;">6.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Unrated with low FCF — institutional investors will require heavy wrapping. FCF insufficient to cover lease (-1.1x) — revenue ramp or backstop critical. Strong backstop ecosystem (Broadcom, Google, Amazon) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$22,750M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$5,250M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$3,500M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$3,500M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> Broadcom / Google / Amazon
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">Rivian
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (RIVN)</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Electric Vehicles / Manufacturing &nbsp;·&nbsp; USA</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#eab308;">52.0<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#eab308;font-weight:700;">CONDITIONALLY SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">EV manufacturer ramping production. High CapEx, pre-profit, but has Amazon delivery van contract as predictable demand anchor.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: Hypothetical: Rivian Manufacturing Equipment SPV.</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:55.0%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">11.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Industrial / Manufacturing Equipment has moderate SPV market depth. Standardization score 5/10 → +2.5 pts. Low residual value (35%) limits senior tranche LTV. Medium asset life (8yr) supports 3–5yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#f97316;height:100%;width:45.0%;"></div></div><span style="color:#f97316;font-weight:600;font-size:13px;">9.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Low recurring revenue (35%) — lease service risk elevated. Negative/near-zero EBITDA (-18%) — cannot support lease obligations. Rapid revenue growth (120% 3yr CAGR) signals expanding capacity needs. Moderate concentration risk (38% top customer).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:50.0%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">10.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Minimal leverage (0.0x) — less urgent need for off-BS treatment. Management targets IG — off-BS structure avoids on-balance-sheet debt that would delay IG achievement. Very high CapEx intensity (24% of revenue) — SPV financing is a natural capital efficiency tool. Weak interest coverage (-3.0x) — lease costs may strain P&amp;L.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:75.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">15.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">$1,500M asset pool supports well-structured SPV with institutional syndication to insurance/pension funds. $1,200M annual CapEx supports repeat/shelf SPV program. $5,100M revenue base supports credible lessee profile.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#f97316;height:100%;width:35.0%;"></div></div><span style="color:#f97316;font-weight:600;font-size:13px;">7.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Sub-IG lessee — SPV requires significant credit wrapping. FCF insufficient to cover lease (-20.0x) — revenue ramp or backstop critical. Strong backstop ecosystem (Amazon, Volkswagen) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$975M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$225M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$150M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$150M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> Amazon / Volkswagen
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">Palantir Technologies
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (PLTR)</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Software / Government Analytics &nbsp;·&nbsp; USA</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#eab308;">41.0<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#eab308;font-weight:700;">CONDITIONALLY SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">Software analytics company. Asset-light model; minimal physical assets to SPV-finance. Revenue is growing but software contracts don&#x27;t fit the asset-backed SPV model.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: No comparable deal on record</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#ef4444;height:100%;width:17.5%;"></div></div><span style="color:#ef4444;font-weight:600;font-size:13px;">3.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Other / Custom Assets has limited SPV financing history. Standardization score 1/10 → +0.5 pts. Very low residual value (5%) — collateral risk is high. Short asset life (3yr) constrains tenor; requires faster amortization.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:85.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">17.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (75%) → predictable lease coverage. Thin EBITDA margin (38%) increases lease service stress. Rapid revenue growth (22% 3yr CAGR) signals expanding capacity needs. Diversified revenue base with long-term contracts (60%).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#f97316;height:100%;width:27.5%;"></div></div><span style="color:#f97316;font-weight:600;font-size:13px;">5.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Minimal leverage (0.0x) — less urgent need for off-BS treatment. Unrated — SPV structure provides access to institutional debt markets. Low CapEx intensity (2%) — limited SPV motivation. Strong interest coverage (999.0x) — can absorb lease cost premium.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#ef4444;height:100%;width:20.0%;"></div></div><span style="color:#ef4444;font-weight:600;font-size:13px;">4.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">$50M is sub-scale for a standalone SPV; consider club deal or aggregation vehicle. $45M CapEx limits SPV transaction frequency. $2,900M revenue base supports credible lessee profile.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:55.0%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">11.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Unrated but strong FCF ($1,100M) — private rating process feasible. FCF covers estimated lease payments 275.0x — very strong debt service. No identified backstop guarantor — deal relies purely on lessee credit and residual asset value.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$32M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$8M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$5M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$5M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> None identified
+            </div>
+          </div>
+        </div>
+
+  <div style="color:#334155;font-size:12px;text-align:center;margin-top:40px;padding-top:20px;border-top:1px solid #1e293b;">
+    This analysis is for educational and illustrative purposes only. Financial data is approximate.
+    SPV suitability is one input into a broader structuring process that requires legal, tax, and accounting review.
+  </div>
+</div>
+</body>
+</html>
