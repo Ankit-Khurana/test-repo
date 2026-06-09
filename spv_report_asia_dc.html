@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SPV Financing Suitability Report — 2026-06-09</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #020617; color: #e2e8f0; font-family: 'Segoe UI', system-ui, sans-serif; padding: 40px 20px; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  h1 { font-size: 28px; font-weight: 800; color: #f8fafc; }
+  h2 { font-size: 20px; }
+  .subtitle { color: #64748b; font-size: 14px; margin-top: 6px; margin-bottom: 36px; }
+  table.summary { width: 100%; border-collapse: collapse; margin-bottom: 48px; }
+  table.summary th { text-align: left; color: #64748b; font-size: 12px; padding: 10px 12px; border-bottom: 1px solid #1e293b; }
+  table.summary td { padding: 12px; border-bottom: 1px solid #0f172a; vertical-align: middle; }
+  .section-header { font-size: 18px; font-weight: 700; color: #94a3b8; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 20px; padding-bottom: 8px; border-bottom: 1px solid #1e293b; }
+  tbody tr:hover td { background: #0f172a; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Off-Balance Sheet SPV Financing Suitability</h1>
+  <p class="subtitle">
+    Structure modelled on: Apollo / Blackstone → SPV → Google TPUs → Anthropic (lessee) + Broadcom (backstop) &nbsp;·&nbsp; Report date: 2026-06-09
+  </p>
+
+  <div class="section-header">Summary Rankings</div>
+  <table class="summary">
+    <thead>
+      <tr>
+        <th>#</th><th>Company</th><th>Industry</th><th>Total Score</th><th>Rating</th>
+      </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td style="color:#94a3b8;">1</td>
+          <td><strong>China Tower Corporation</strong><span style="color:#64748b;font-size:12px;"> (0788.HK)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Telecom Tower Infrastructure (State-Owned)</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#22c55e;height:100%;width:93.0%;"></div></div> <span style="color:#22c55e;font-weight:700;">93.0</span></td>
+          <td><span style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</span><br/><span style="font-size:16px;">★★★★★</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">2</td>
+          <td><strong>NTT Communications / e-shelter</strong><span style="color:#64748b;font-size:12px;"> (9432.T (parent))</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Global Data Centres / Telecoms</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#22c55e;height:100%;width:90.0%;"></div></div> <span style="color:#22c55e;font-weight:700;">90.0</span></td>
+          <td><span style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</span><br/><span style="font-size:16px;">★★★★★</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">3</td>
+          <td><strong>edotco Group</strong><span style="color:#64748b;font-size:12px;"> (Private)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Telecom Tower Infrastructure (SE Asia)</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#06b6d4;height:100%;width:75.5%;"></div></div> <span style="color:#06b6d4;font-weight:700;">75.5</span></td>
+          <td><span style="color:#06b6d4;font-weight:700;">SUITABLE</span><br/><span style="font-size:16px;">★★★★☆</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">4</td>
+          <td><strong>Keppel DC REIT</strong><span style="color:#64748b;font-size:12px;"> (AJBU.SGX)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Data Centre REIT</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#06b6d4;height:100%;width:75.0%;"></div></div> <span style="color:#06b6d4;font-weight:700;">75.0</span></td>
+          <td><span style="color:#06b6d4;font-weight:700;">SUITABLE</span><br/><span style="font-size:16px;">★★★★☆</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">5</td>
+          <td><strong>ST Telemedia Global Data Centres</strong><span style="color:#64748b;font-size:12px;"> (Private)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Hyperscale &amp; Colocation Data Centres</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#06b6d4;height:100%;width:75.0%;"></div></div> <span style="color:#06b6d4;font-weight:700;">75.0</span></td>
+          <td><span style="color:#06b6d4;font-weight:700;">SUITABLE</span><br/><span style="font-size:16px;">★★★★☆</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">6</td>
+          <td><strong>GDS Holdings</strong><span style="color:#64748b;font-size:12px;"> (GDS / 9698.HK)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Hyperscale &amp; Colocation Data Centres</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#06b6d4;height:100%;width:73.0%;"></div></div> <span style="color:#06b6d4;font-weight:700;">73.0</span></td>
+          <td><span style="color:#06b6d4;font-weight:700;">SUITABLE</span><br/><span style="font-size:16px;">★★★★☆</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">7</td>
+          <td><strong>NEXTDC</strong><span style="color:#64748b;font-size:12px;"> (NXT.ASX)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Hyperscale Data Centres</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#06b6d4;height:100%;width:72.5%;"></div></div> <span style="color:#06b6d4;font-weight:700;">72.5</span></td>
+          <td><span style="color:#06b6d4;font-weight:700;">SUITABLE</span><br/><span style="font-size:16px;">★★★★☆</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">8</td>
+          <td><strong>Indus Towers</strong><span style="color:#64748b;font-size:12px;"> (INDUSTOWER.NSE)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Telecom Tower Infrastructure</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#06b6d4;height:100%;width:72.5%;"></div></div> <span style="color:#06b6d4;font-weight:700;">72.5</span></td>
+          <td><span style="color:#06b6d4;font-weight:700;">SUITABLE</span><br/><span style="font-size:16px;">★★★★☆</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">9</td>
+          <td><strong>Bridge Data Centres (Asia)</strong><span style="color:#64748b;font-size:12px;"> (Private)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Hyperscale Data Centres (SE Asia)</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#06b6d4;height:100%;width:70.0%;"></div></div> <span style="color:#06b6d4;font-weight:700;">70.0</span></td>
+          <td><span style="color:#06b6d4;font-weight:700;">SUITABLE</span><br/><span style="font-size:16px;">★★★★☆</span></td>
+        </tr>
+        <tr>
+          <td style="color:#94a3b8;">10</td>
+          <td><strong>CtrlS Datacenters</strong><span style="color:#64748b;font-size:12px;"> (Private)</span></td>
+          <td style="color:#94a3b8;font-size:12px;">Hyperscale Data Centres</td>
+          <td><div style="background:#1e293b;border-radius:4px;height:18px;width:200px;overflow:hidden;display:inline-block;"><div style="background:#06b6d4;height:100%;width:69.5%;"></div></div> <span style="color:#06b6d4;font-weight:700;">69.5</span></td>
+          <td><span style="color:#06b6d4;font-weight:700;">SUITABLE</span><br/><span style="font-size:16px;">★★★★☆</span></td>
+        </tr></tbody>
+  </table>
+
+  <div class="section-header">Detailed Analysis</div>
+  
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">China Tower Corporation
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (0788.HK)</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Telecom Tower Infrastructure (State-Owned) &nbsp;·&nbsp; China</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#22c55e;">93.0<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">World&#x27;s largest tower company by site count with 2.1M+ tower sites, jointly owned by China Mobile, China Unicom, and China Telecom. State-owned enterprise structure means sovereign backstop is implicit. Offshore USD SPV issuance would diversify its funding base away from onshore CNY bonds and unlock European/US institutional investors.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: China Tower Corp A-share / H-share refinancing (~¥35B/year); CTIC / CDB infrastructure bond programme (offshore USD SPV, comparable).</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:97.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">19.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Telecom / Tower Infrastructure has strong SPV financing precedent. Standardization score 9/10 → +4.5 pts. Strong residual value (65%) supports senior tranche coverage. Long asset life (25yr) supports 7–10yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:77.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">15.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (98%) → predictable lease coverage. Strong, stable EBITDA margin (65%; 3yr avg 64%). Slow growth (5% 3yr CAGR). Moderate concentration risk (42% top customer).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:90.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Moderate leverage (2.8x Net Debt/EBITDA). Investment-grade rating (A) — off-BS preserves ratio metrics critical for maintaining IG. Very high CapEx intensity (41% of revenue) — SPV financing is a natural capital efficiency tool. Strong interest coverage (5.2x) — can absorb lease cost premium.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:100.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">20.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Asset pool of $8,000M supports flagship SPV with full tranche stack (A1/A2/Mezz/Sub/Equity) and broad investor syndication. Annual CapEx of $5,500M creates a recurring pipeline for SPV programs. $13,300M revenue base attracts top-tier capital providers.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:100.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">20.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Strong credit (A) — A1/A2 notes can be rated AAA/AA with minimal credit enhancement. FCF covers estimated lease payments 5.5x — very strong debt service. Strong backstop ecosystem (China Mobile (shareholder + anchor), China Unicom (shareholder + anchor), China Telecom (shareholder + anchor)) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$5,200M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$1,200M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$800M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$800M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> China Mobile (shareholder + anchor) / China Unicom (shareholder + anchor) / China Telecom (shareholder + anchor)
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">NTT Communications / e-shelter
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (9432.T (parent))</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Global Data Centres / Telecoms &nbsp;·&nbsp; Japan</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#22c55e;">90.0<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#22c55e;font-weight:700;">HIGHLY SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">NTT Ltd&#x27;s global data centre arm, operating 160+ data centres across 20+ countries including the e-shelter brand in Germany and Gyron in the UK. Parent NTT Corporation is A-rated. Massive AI-driven expansion plan ($3.3B IOWN investment). SPV financing would let NTT separate data centre balance sheet from parent telecoms to access specialised data centre capital.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: NTT DATA Centres EMEA bond programme (~€2B); NTT / Brookfield data centre JV Singapore ($1.2B, 2023).</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:90.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Data Center Infrastructure has strong SPV financing precedent. Standardization score 8/10 → +4.0 pts. Moderate residual value (58%) adequate for investment-grade tranching. Long asset life (25yr) supports 7–10yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:95.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">19.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (85%) → predictable lease coverage. Strong, stable EBITDA margin (48%; 3yr avg 46%). Solid revenue growth (14% 3yr CAGR). Diversified revenue base with long-term contracts (80%).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:92.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High existing leverage (5.2x Net Debt/EBITDA) — strong motivation to avoid on-balance-sheet debt. Investment-grade rating (A) — off-BS preserves ratio metrics critical for maintaining IG. Very high CapEx intensity (89% of revenue) — SPV financing is a natural capital efficiency tool. Adequate interest coverage (3.5x).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:82.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">16.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">$4,000M asset pool supports well-structured SPV with institutional syndication to insurance/pension funds. Annual CapEx of $2,500M creates a recurring pipeline for SPV programs. $2,800M revenue base supports credible lessee profile.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:90.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Strong credit (A) — A1/A2 notes can be rated AAA/AA with minimal credit enhancement. FCF covers lease payments 1.6x — adequate coverage. Strong backstop ecosystem (NTT Corporation (A-rated parent), Brookfield Asset Management (JV partner), Japanese Government (strategic infrastructure)) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$2,600M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$600M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$400M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$400M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> NTT Corporation (A-rated parent) / Brookfield Asset Management (JV partner) / Japanese Government (strategic infrastructure)
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">edotco Group
+                
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Telecom Tower Infrastructure (SE Asia) &nbsp;·&nbsp; Malaysia</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#06b6d4;">75.5<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#06b6d4;font-weight:700;">SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">Southeast Asia&#x27;s largest homegrown tower company with 50,000+ towers across Malaysia, Bangladesh, Pakistan, Myanmar, Cambodia, Sri Lanka, and the Philippines. Owned by Axiata Group (BBB- rated). Structurally similar to Helios Towers: sub-IG parent, high-quality long-term MNO leases, and strong motivation to use SPV structures to access international capital at investment-grade pricing.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: edotco Bangladesh tower securitisation (~$500M, 2023); Axiata / Telenor merger creates anchor MNO tenants across markets.</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:95.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">19.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Telecom / Tower Infrastructure has strong SPV financing precedent. Standardization score 8/10 → +4.0 pts. Strong residual value (60%) supports senior tranche coverage. Long asset life (30yr) supports 7–10yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:85.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">17.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (97%) → predictable lease coverage. Strong, stable EBITDA margin (58%; 3yr avg 56%). Solid revenue growth (15% 3yr CAGR). Moderate concentration risk (30% top customer).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:87.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">17.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High existing leverage (5.4x Net Debt/EBITDA) — strong motivation to avoid on-balance-sheet debt. Management targets IG — off-BS structure avoids on-balance-sheet debt that would delay IG achievement. Very high CapEx intensity (43% of revenue) — SPV financing is a natural capital efficiency tool. Adequate interest coverage (2.8x).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:60.0%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">12.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">$1,500M asset pool supports well-structured SPV with institutional syndication to insurance/pension funds. $300M annual CapEx supports one-off SPV transactions. $700M revenue — may require credit enhancement for broad syndication.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:50.0%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">10.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Unrated with moderate FCF ($120M). FCF just covers lease payments (1.0x) — thin; growth required. Strong backstop ecosystem (Axiata Group (BBB- parent), Telenor (strategic JV partner), Khazanah Nasional (Malaysian SWF, Axiata shareholder)) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$975M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$225M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$150M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$150M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> Axiata Group (BBB- parent) / Telenor (strategic JV partner) / Khazanah Nasional (Malaysian SWF, Axiata shareholder)
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">Keppel DC REIT
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (AJBU.SGX)</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Data Centre REIT &nbsp;·&nbsp; Singapore</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#06b6d4;">75.0<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#06b6d4;font-weight:700;">SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">Singapore&#x27;s first and largest data centre REIT with 23 assets across Singapore, Germany, the Netherlands, Italy, Ireland, the UK, Malaysia, and Australia. Listed on SGX with Keppel Corporation (BBB+) as sponsor. The REIT structure itself is functionally an SPV; fresh asset-level SPVs would let it finance AI-upgrade capex on its existing portfolio off-balance-sheet.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: Keppel DC REIT Singapore Campus 1 asset refinancing ($600M, 2023); Keppel DC Singapore 7 development (€300M, Germany, forward-funded).</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:97.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">19.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Data Center Infrastructure has strong SPV financing precedent. Standardization score 9/10 → +4.5 pts. Strong residual value (65%) supports senior tranche coverage. Long asset life (25yr) supports 7–10yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:95.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">19.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (96%) → predictable lease coverage. Strong, stable EBITDA margin (78%; 3yr avg 76%). Solid revenue growth (12% 3yr CAGR). Diversified revenue base with long-term contracts (88%).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:72.5%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">14.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High existing leverage (11.2x Net Debt/EBITDA) — strong motivation to avoid on-balance-sheet debt. Unrated — SPV structure provides access to institutional debt markets. Very high CapEx intensity (109% of revenue) — SPV financing is a natural capital efficiency tool. Adequate interest coverage (2.9x).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:60.0%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">12.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">$1,500M asset pool supports well-structured SPV with institutional syndication to insurance/pension funds. $250M annual CapEx supports one-off SPV transactions. $230M revenue — may require credit enhancement for broad syndication.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:50.0%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">10.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Unrated with moderate FCF ($120M). FCF just covers lease payments (1.0x) — thin; growth required. Strong backstop ecosystem (Keppel Corporation (BBB+ sponsor), GIC Private Limited (Singaporean SWF), Temasek Holdings) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$975M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$225M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$150M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$150M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> Keppel Corporation (BBB+ sponsor) / GIC Private Limited (Singaporean SWF) / Temasek Holdings
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">ST Telemedia Global Data Centres
+                
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Hyperscale &amp; Colocation Data Centres &nbsp;·&nbsp; Singapore</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#06b6d4;">75.0<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#06b6d4;font-weight:700;">SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">One of Asia&#x27;s largest data centre operators, owned by Singapore Technologies Telemedia (ST Engineering subsidiary) and backed by Temasek Holdings. Operates 75+ data centres across Singapore, UK, Germany, India, and China. Strong SOE-equivalent backing gives investment-grade lessee quality despite being unrated. Key candidate for hyperscale forward-funding SPVs in Asia.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: STT GDC Yen Phong Data Centre, Vietnam (forward-funded, $300M, 2023); STT GDC India hyperscale programme (~$4B pipeline, 2024–2027).</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:90.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Data Center Infrastructure has strong SPV financing precedent. Standardization score 8/10 → +4.0 pts. Moderate residual value (58%) adequate for investment-grade tranching. Long asset life (25yr) supports 7–10yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:100.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">20.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (88%) → predictable lease coverage. Strong, stable EBITDA margin (55%; 3yr avg 52%). Rapid revenue growth (22% 3yr CAGR) signals expanding capacity needs. Diversified revenue base with long-term contracts (82%).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:87.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">17.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High existing leverage (6.5x Net Debt/EBITDA) — strong motivation to avoid on-balance-sheet debt. Management targets IG — off-BS structure avoids on-balance-sheet debt that would delay IG achievement. Very high CapEx intensity (167% of revenue) — SPV financing is a natural capital efficiency tool. Adequate interest coverage (2.8x).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:67.5%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">13.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">$3,000M asset pool supports well-structured SPV with institutional syndication to insurance/pension funds. $1,500M annual CapEx supports repeat/shelf SPV program. $900M revenue — may require credit enhancement for broad syndication.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#f97316;height:100%;width:30.0%;"></div></div><span style="color:#f97316;font-weight:600;font-size:13px;">6.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Unrated with low FCF — institutional investors will require heavy wrapping. FCF insufficient to cover lease (-1.2x) — revenue ramp or backstop critical. Strong backstop ecosystem (Temasek Holdings (ultimate owner), ST Engineering / ST Telemedia, GIC Private Limited) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$1,950M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$450M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$300M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$300M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> Temasek Holdings (ultimate owner) / ST Engineering / ST Telemedia / GIC Private Limited
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">GDS Holdings
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (GDS / 9698.HK)</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Hyperscale &amp; Colocation Data Centres &nbsp;·&nbsp; China</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#06b6d4;">73.0<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#06b6d4;font-weight:700;">SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">China&#x27;s second-largest data centre operator by revenue with 100+ facilities. Expanding internationally via GDS International (Southeast Asia). Sub-IG credit but strong anchor tenants (Alibaba, ByteDance, Tencent). High motivation to use international SPV structures to reduce USD funding costs and diversify away from expensive onshore CNY borrowing.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: GDS International Series A financing ($230M, Hillhouse + Temasek, 2022); GDS / STT GDC joint venture data centres, Malaysia and Indonesia.</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:90.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Data Center Infrastructure has strong SPV financing precedent. Standardization score 8/10 → +4.0 pts. Moderate residual value (50%) adequate for investment-grade tranching. Long asset life (20yr) supports 7–10yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:85.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">17.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (88%) → predictable lease coverage. Strong, stable EBITDA margin (40%; 3yr avg 38%). Solid revenue growth (15% 3yr CAGR). Moderate concentration risk (32% top customer).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:80.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">16.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High existing leverage (10.4x Net Debt/EBITDA) — strong motivation to avoid on-balance-sheet debt. Management targets IG — off-BS structure avoids on-balance-sheet debt that would delay IG achievement. Very high CapEx intensity (86% of revenue) — SPV financing is a natural capital efficiency tool. Weak interest coverage (1.8x) — lease costs may strain P&amp;L.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:75.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">15.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">$3,000M asset pool supports well-structured SPV with institutional syndication to insurance/pension funds. $1,200M annual CapEx supports repeat/shelf SPV program. $1,400M revenue base supports credible lessee profile.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#f97316;height:100%;width:35.0%;"></div></div><span style="color:#f97316;font-weight:600;font-size:13px;">7.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Sub-IG lessee — SPV requires significant credit wrapping. FCF insufficient to cover lease (-2.1x) — revenue ramp or backstop critical. Strong backstop ecosystem (Alibaba Cloud (anchor + strategic investor), ByteDance, Tencent Cloud) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$1,950M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$450M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$300M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$300M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> Alibaba Cloud (anchor + strategic investor) / ByteDance / Tencent Cloud
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">NEXTDC
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (NXT.ASX)</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Hyperscale Data Centres &nbsp;·&nbsp; Australia</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#06b6d4;">72.5<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#06b6d4;font-weight:700;">SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">Australia&#x27;s leading hyperscale data centre operator with 17 facilities across Sydney, Melbourne, Brisbane, Perth, and Canberra, plus international expansion. Carrying A$4.6B in debt to fund an A$10B+ construction pipeline pre-leased to AWS, Microsoft, Google, and Macquarie. The most direct Asia-Pacific analog to the Anthropic/Blackstone forward-funding SPV structure.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: NEXTDC S4 Sydney data centre forward-funding ($2B+ construction, Microsoft anchor pre-lease, 2024). AirTrunk (competitor) acquired by Blackstone for A$24B (Sep 2024) — confirms the market thesis.</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:90.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Data Center Infrastructure has strong SPV financing precedent. Standardization score 8/10 → +4.0 pts. Moderate residual value (55%) adequate for investment-grade tranching. Long asset life (25yr) supports 7–10yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:90.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (90%) → predictable lease coverage. Strong, stable EBITDA margin (52%; 3yr avg 50%). Rapid revenue growth (22% 3yr CAGR) signals expanding capacity needs. Moderate concentration risk (35% top customer).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:80.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">16.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High existing leverage (18.5x Net Debt/EBITDA) — strong motivation to avoid on-balance-sheet debt. Management targets IG — off-BS structure avoids on-balance-sheet debt that would delay IG achievement. Very high CapEx intensity (393% of revenue) — SPV financing is a natural capital efficiency tool. Weak interest coverage (1.5x) — lease costs may strain P&amp;L.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:67.5%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">13.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">$2,000M asset pool supports well-structured SPV with institutional syndication to insurance/pension funds. $1,100M annual CapEx supports repeat/shelf SPV program. $280M revenue — may require credit enhancement for broad syndication.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#f97316;height:100%;width:35.0%;"></div></div><span style="color:#f97316;font-weight:600;font-size:13px;">7.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Sub-IG lessee — SPV requires significant credit wrapping. FCF insufficient to cover lease (-5.0x) — revenue ramp or backstop critical. Strong backstop ecosystem (AWS (anchor tenant / pre-lease), Microsoft Azure, Google Cloud) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$1,300M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$300M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$200M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$200M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> AWS (anchor tenant / pre-lease) / Microsoft Azure / Google Cloud
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">Indus Towers
+                <span style='color:#64748b;font-size:14px;font-weight:400;'> (INDUSTOWER.NSE)</span>
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Telecom Tower Infrastructure &nbsp;·&nbsp; India</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#06b6d4;">72.5<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#06b6d4;font-weight:700;">SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">India&#x27;s largest telecom tower company with 226,000+ towers, majority-owned by Bharti Airtel (53%). The Jio-driven 4G/5G rollout creates structural demand for new sites. Indus has already used an InvIT (Infrastructure Investment Trust) — India&#x27;s SEBI-regulated SPV equivalent — and is the most market-ready Indian candidate for international SPV financing.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: Bharti Airtel / Indus Towers InvIT programme (SEBI-approved, ~₹5,000Cr); ATC India tower portfolio sale to Brookfield (~$1.9B, 2024).</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:97.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">19.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Telecom / Tower Infrastructure has strong SPV financing precedent. Standardization score 9/10 → +4.5 pts. Strong residual value (65%) supports senior tranche coverage. Long asset life (30yr) supports 7–10yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:77.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">15.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (98%) → predictable lease coverage. Strong, stable EBITDA margin (52%; 3yr avg 50%). Slow growth (3% 3yr CAGR). Moderate concentration risk (53% top customer).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:60.0%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">12.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Low leverage (1.5x Net Debt/EBITDA) but off-BS still beneficial for capital efficiency. Unrated — SPV structure provides access to institutional debt markets. Very high CapEx intensity (37% of revenue) — SPV financing is a natural capital efficiency tool. Strong interest coverage (6.5x) — can absorb lease cost premium.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:67.5%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">13.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">$2,000M asset pool supports well-structured SPV with institutional syndication to insurance/pension funds. $380M annual CapEx supports one-off SPV transactions. $1,020M revenue base supports credible lessee profile.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:60.0%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">12.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Unrated with moderate FCF ($380M). FCF covers lease payments 2.4x — adequate coverage. Strong backstop ecosystem (Bharti Airtel (53% shareholder + anchor tenant), Vodafone Idea, Brookfield Asset Management (established buyer)) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$1,300M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$300M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$200M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$200M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> Bharti Airtel (53% shareholder + anchor tenant) / Vodafone Idea / Brookfield Asset Management (established buyer)
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">Bridge Data Centres (Asia)
+                
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Hyperscale Data Centres (SE Asia) &nbsp;·&nbsp; Malaysia / Singapore</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#06b6d4;">70.0<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#06b6d4;font-weight:700;">SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">Hyperscale data centre developer operating in Malaysia, Indonesia, Thailand, and India. Backed by Warburg Pincus and Microsoft. Microsoft&#x27;s anchor tenant relationships and committed CapEx in Southeast Asia (€3.2B investment announced 2024) create ideal forward-funding SPV conditions — the lessee credit is effectively Microsoft, not Bridge.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: Bridge / Microsoft Malaysia hyperscale campus, Cyberjaya (~$1B, 2024); Bridge Data Centres Indonesia, Jakarta (forward-funded, ~$600M, 2024).</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:90.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">18.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Data Center Infrastructure has strong SPV financing precedent. Standardization score 8/10 → +4.0 pts. Moderate residual value (55%) adequate for investment-grade tranching. Long asset life (22yr) supports 7–10yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:82.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">16.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (88%) → predictable lease coverage. Acceptable EBITDA margin (50%; 3yr avg 44%). Rapid revenue growth (70% 3yr CAGR) signals expanding capacity needs. Moderate concentration risk (50% top customer).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:80.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">16.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High existing leverage (9.0x Net Debt/EBITDA) — strong motivation to avoid on-balance-sheet debt. Management targets IG — off-BS structure avoids on-balance-sheet debt that would delay IG achievement. Very high CapEx intensity (300% of revenue) — SPV financing is a natural capital efficiency tool. Weak interest coverage (1.8x) — lease costs may strain P&amp;L.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:67.5%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">13.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">$2,500M asset pool supports well-structured SPV with institutional syndication to insurance/pension funds. $1,200M annual CapEx supports repeat/shelf SPV program. $400M revenue — may require credit enhancement for broad syndication.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#f97316;height:100%;width:30.0%;"></div></div><span style="color:#f97316;font-weight:600;font-size:13px;">6.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Unrated with low FCF — institutional investors will require heavy wrapping. FCF insufficient to cover lease (-3.0x) — revenue ramp or backstop critical. Strong backstop ecosystem (Microsoft (anchor tenant — committed $3.2B SEA investment), Warburg Pincus (PE sponsor), Malaysian Government / MDEC (strategic digital infra)) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$1,625M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$375M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$250M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$250M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> Microsoft (anchor tenant — committed $3.2B SEA investment) / Warburg Pincus (PE sponsor) / Malaysian Government / MDEC (strategic digital infra)
+            </div>
+          </div>
+        </div>
+        <div style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div>
+              <h2 style="margin:0;color:#f1f5f9;">CtrlS Datacenters
+                
+              </h2>
+              <div style="color:#64748b;font-size:13px;">Hyperscale Data Centres &nbsp;·&nbsp; India</div>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:28px;font-weight:800;color:#06b6d4;">69.5<span style="font-size:16px;color:#64748b;">/100</span></div>
+              <div style="color:#06b6d4;font-weight:700;">SUITABLE</div>
+            </div>
+          </div>
+          <p style="color:#94a3b8;font-size:14px;margin-bottom:16px;">India&#x27;s largest hyperscale data centre operator by owned capacity, with a 400MW+ expansion programme serving AWS, Microsoft, and Google. India&#x27;s data centre market is growing at 20%+ CAGR driven by digital India initiatives and localization requirements. CtrlS is the best-positioned private Indian data centre company for a Blackstone-style forward-funding SPV given its hyperscaler anchor tenants.</p>
+          <div style="color:#64748b;font-size:12px;margin-bottom:20px;">Comparable: CtrlS / AWS forward-funding programme, Hyderabad (~₹10,000Cr pipeline, 2024); Blackstone / Lumina CloudInfra data centre acquisition (~$1.5B, India, 2024).</div>
+
+          <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+            <thead>
+              <tr style="border-bottom:1px solid #1e293b;">
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Dimension</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;width:22%;">Score</th>
+                <th style="text-align:left;color:#64748b;font-size:12px;padding:6px 8px;">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Asset Suitability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:87.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">17.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Data Center Infrastructure has strong SPV financing precedent. Standardization score 7/10 → +3.5 pts. Moderate residual value (50%) adequate for investment-grade tranching. Long asset life (20yr) supports 7–10yr debt.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Revenue Predictability</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:82.5%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">16.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High recurring revenue (85%) → predictable lease coverage. Acceptable EBITDA margin (48%; 3yr avg 42%). Rapid revenue growth (35% 3yr CAGR) signals expanding capacity needs. Moderate concentration risk (30% top customer).</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Balance Sheet Need</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#22c55e;height:100%;width:80.0%;"></div></div><span style="color:#22c55e;font-weight:600;font-size:13px;">16.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">High existing leverage (10.4x Net Debt/EBITDA) — strong motivation to avoid on-balance-sheet debt. Management targets IG — off-BS structure avoids on-balance-sheet debt that would delay IG achievement. Very high CapEx intensity (281% of revenue) — SPV financing is a natural capital efficiency tool. Weak interest coverage (1.8x) — lease costs may strain P&amp;L.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Deal Scale</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#eab308;height:100%;width:67.5%;"></div></div><span style="color:#eab308;font-weight:600;font-size:13px;">13.5/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">$1,500M asset pool supports well-structured SPV with institutional syndication to insurance/pension funds. $900M annual CapEx supports repeat/shelf SPV program. $320M revenue — may require credit enhancement for broad syndication.</td>
+            </tr>
+            <tr>
+              <td style="color:#cbd5e1;font-weight:600;white-space:nowrap;">Creditworthiness</td>
+              <td><div style="display:flex;align-items:center;gap:8px;"><div style="background:#1e293b;border-radius:4px;height:14px;width:160px;overflow:hidden;"><div style="background:#f97316;height:100%;width:30.0%;"></div></div><span style="color:#f97316;font-weight:600;font-size:13px;">6.0/20</span></div></td>
+              <td style="color:#94a3b8;font-size:13px;">Unrated with low FCF — institutional investors will require heavy wrapping. FCF insufficient to cover lease (-3.3x) — revenue ramp or backstop critical. Strong backstop ecosystem (AWS (anchor tenant), Microsoft Azure, Google Cloud) — senior tranches can achieve AAA/AA rating.</td>
+            </tr></tbody>
+          </table>
+
+          <div style="background:#1e293b;border-radius:8px;padding:16px;">
+            <div style="color:#94a3b8;font-size:12px;font-weight:700;margin-bottom:8px;">INDICATIVE SPV DEBT STACK</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;">
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #22c55e;">
+                <div style="color:#64748b;font-size:11px;">A1/A2 NOTES (SENIOR)</div>
+                <div style="color:#22c55e;font-weight:700;">$975M</div>
+                <div style="color:#64748b;font-size:11px;">65% LTV · Target AAA/AA</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #06b6d4;">
+                <div style="color:#64748b;font-size:11px;">MEZZANINE</div>
+                <div style="color:#06b6d4;font-weight:700;">$225M</div>
+                <div style="color:#64748b;font-size:11px;">15% · Target BBB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #eab308;">
+                <div style="color:#64748b;font-size:11px;">SUBORDINATED</div>
+                <div style="color:#eab308;font-weight:700;">$150M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Target BB</div>
+              </div>
+              <div style="background:#0f172a;padding:10px;border-radius:6px;border-left:3px solid #ef4444;">
+                <div style="color:#64748b;font-size:11px;">FIRST-LOSS EQUITY</div>
+                <div style="color:#ef4444;font-weight:700;">$150M</div>
+                <div style="color:#64748b;font-size:11px;">10% · Sponsor/Equity</div>
+              </div>
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#cbd5e1;">Backstop Guarantor:</strong> AWS (anchor tenant) / Microsoft Azure / Google Cloud
+            </div>
+          </div>
+        </div>
+
+  <div style="color:#334155;font-size:12px;text-align:center;margin-top:40px;padding-top:20px;border-top:1px solid #1e293b;">
+    This analysis is for educational and illustrative purposes only. Financial data is approximate.
+    SPV suitability is one input into a broader structuring process that requires legal, tax, and accounting review.
+  </div>
+</div>
+</body>
+</html>

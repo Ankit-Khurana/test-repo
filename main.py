@@ -18,13 +18,15 @@ using the structure from the $35B Anthropic / Google TPU / Blackstone deal:
     Institutional Investors (insurance, pension, asset managers)
 
 Usage:
-    python main.py                          # analyze all sample companies (global)
-    python main.py --region europe          # analyze European companies only
-    python main.py --region all             # analyze global + European combined
-    python main.py --company "CoreWeave"    # single company detail
-    python main.py --html report.html       # save HTML report
-    python main.py --threshold 60           # only show score >= 60
-    python main.py --custom                 # enter your own company data
+    python main.py                              # global sample companies
+    python main.py --region europe              # European utilities/infra
+    python main.py --region europe-dc           # European data centres & telecom towers
+    python main.py --region asia-dc             # Asian data centres & telecom towers
+    python main.py --region all                 # all datasets combined
+    python main.py --company "NEXTDC"           # single company detail
+    python main.py --html report.html           # save HTML report
+    python main.py --threshold 60               # only show score >= 60
+    python main.py --custom                     # enter your own company data
 """
 
 import argparse
@@ -33,6 +35,8 @@ from pathlib import Path
 
 from spv_analyzer.sample_companies import SAMPLE_COMPANIES
 from spv_analyzer.european_companies import EUROPEAN_COMPANIES
+from spv_analyzer.europe_dc_telecom import EUROPE_DC_TELECOM
+from spv_analyzer.asia_dc_telecom import ASIA_DC_TELECOM
 from spv_analyzer.scoring import analyze_company
 from spv_analyzer.report import (
     print_summary_table,
@@ -156,13 +160,12 @@ def main() -> None:
     )
     parser.add_argument(
         "--region", "-r",
-        choices=["global", "europe", "all"],
+        choices=["global", "europe", "europe-dc", "asia-dc", "all"],
         default="global",
         help=(
-            "Company universe to analyze: "
-            "'global' (default, US/global sample), "
-            "'europe' (European companies), "
-            "'all' (combined)."
+            "Company universe: 'global' (US/global), 'europe' (EU utilities/infra), "
+            "'europe-dc' (EU data centres & towers), 'asia-dc' (Asia data centres & towers), "
+            "'all' (everything combined)."
         ),
     )
     parser.add_argument(
@@ -197,8 +200,12 @@ def main() -> None:
         companies = [custom_company]
     elif args.region == "europe":
         companies = EUROPEAN_COMPANIES
+    elif args.region == "europe-dc":
+        companies = EUROPE_DC_TELECOM
+    elif args.region == "asia-dc":
+        companies = ASIA_DC_TELECOM
     elif args.region == "all":
-        companies = SAMPLE_COMPANIES + EUROPEAN_COMPANIES
+        companies = SAMPLE_COMPANIES + EUROPEAN_COMPANIES + EUROPE_DC_TELECOM + ASIA_DC_TELECOM
     else:
         companies = SAMPLE_COMPANIES
 
