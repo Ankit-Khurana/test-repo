@@ -18,7 +18,9 @@ using the structure from the $35B Anthropic / Google TPU / Blackstone deal:
     Institutional Investors (insurance, pension, asset managers)
 
 Usage:
-    python main.py                          # analyze all sample companies
+    python main.py                          # analyze all sample companies (global)
+    python main.py --region europe          # analyze European companies only
+    python main.py --region all             # analyze global + European combined
     python main.py --company "CoreWeave"    # single company detail
     python main.py --html report.html       # save HTML report
     python main.py --threshold 60           # only show score >= 60
@@ -30,6 +32,7 @@ import sys
 from pathlib import Path
 
 from spv_analyzer.sample_companies import SAMPLE_COMPANIES
+from spv_analyzer.european_companies import EUROPEAN_COMPANIES
 from spv_analyzer.scoring import analyze_company
 from spv_analyzer.report import (
     print_summary_table,
@@ -152,6 +155,17 @@ def main() -> None:
         epilog=__doc__,
     )
     parser.add_argument(
+        "--region", "-r",
+        choices=["global", "europe", "all"],
+        default="global",
+        help=(
+            "Company universe to analyze: "
+            "'global' (default, US/global sample), "
+            "'europe' (European companies), "
+            "'all' (combined)."
+        ),
+    )
+    parser.add_argument(
         "--company", "-c",
         help="Show detailed analysis for a specific company by name.",
     )
@@ -181,6 +195,10 @@ def main() -> None:
     if args.custom:
         custom_company = run_custom_input()
         companies = [custom_company]
+    elif args.region == "europe":
+        companies = EUROPEAN_COMPANIES
+    elif args.region == "all":
+        companies = SAMPLE_COMPANIES + EUROPEAN_COMPANIES
     else:
         companies = SAMPLE_COMPANIES
 
